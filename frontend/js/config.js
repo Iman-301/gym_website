@@ -11,7 +11,7 @@
     stored ||
     window.AAAGym.apiBase ||
     productionApi ||
-    (local ? 'http://localhost:3000' : '')
+    (local ? 'http://localhost:3001' : '')
   ).replace(/\/$/, '');
 
   var path = window.location.pathname.replace(/\\/g, '/');
