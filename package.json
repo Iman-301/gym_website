@@ -6,7 +6,9 @@
   "scripts": {
     "build": "cd backend && npm install && npm run build",
     "start": "cd backend && npm run start:prod",
-    "dev": "cd backend && npm run start:dev"
+    "dev": "cd backend && npm run start:dev",
+    "dev:api": "npm run start:dev --prefix backend",
+    "dev:web": "npx --yes serve frontend -p 5500"
   },
   "engines": {
     "node": ">=18"
